@@ -1,0 +1,58 @@
+
+[
+    {
+        "id": 1,
+        "question": "Which programming language is widely used in AI and Machine Learning?",
+        "options": {
+            "A": "HTML",
+            "B": "Python",
+            "C": "CSS",
+            "D": "XML"
+        },
+        "answer": "B"
+    },
+    {
+        "id": 2,
+        "question": "What does CPU stand for?",
+        "options": {
+            "A": "Central Processing Unit",
+            "B": "Computer Personal Unit",
+            "C": "Central Program Utility",
+            "D": "Control Processing User"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 3,
+        "question": "Which data structure follows FIFO?",
+        "options": {
+            "A": "Stack",
+            "B": "Tree",
+            "C": "Queue",
+            "D": "Graph"
+        },
+        "answer": "C"
+    },
+    {
+        "id": 4,
+        "question": "Which library is commonly used for numerical computing in Python?",
+        "options": {
+            "A": "NumPy",
+            "B": "Flask",
+            "C": "Django",
+            "D": "Tkinter"
+        },
+        "answer": "A"
+    },
+    {
+        "id": 5,
+        "question": "What does SQL stand for?",
+        "options": {
+            "A": "Simple Question Language",
+            "B": "Structured Query Language",
+            "C": "System Quick Logic",
+            "D": "Sequential Question List"
+        },
+        "answer": "B"
+    }
+]
